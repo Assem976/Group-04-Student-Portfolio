@@ -1,0 +1,15 @@
+GROUP 04 WEBSITE - START HERE
+
+This project contains two separate website versions:
+
+1. HTML-only
+   Open HTML-only/index.html. This version uses HTML only. It has no CSS or JavaScript files linked.
+
+2. HTML-CSS-JS
+   Open HTML-CSS-JS/index.html. This version uses HTML, an external stylesheet in assets/style.css, and a small JavaScript example in assets/script.js.
+
+Each version contains eight separate pages: Home, Resume, Classes, Projects, Books, HTML 5 Examples, Contact and CSS Site.
+
+To preview locally, open the relevant index.html file in a browser. To publish, upload the contents of ONE version to the root of a GitHub Pages repository. Do not upload both folders as the website root unless you want the site to open inside a subfolder.
+
+Contact details are fictional examples. Replace them only if each group member agrees.

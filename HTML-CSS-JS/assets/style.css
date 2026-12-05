@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: #263d39;
+    background-color: #f3f0e9;
+    font-size: 18px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 36px;
+}
+
+h2 {
+    color: #263d39;
+    font-size: 30px;
+}
+
+h3 {
+    color: #315b55;
+    font-size: 24px;
+}
+
+p {
+    color: #59645f;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #243d3a;
+    padding: 25px;
+}
+
+header p {
+    color: #e8e1d5;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background-color: #315b55;
+    padding: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #d5a77b;
+}
+
+
+/* MAIN */
+
+main {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+
+/* SECTIONS */
+
+section {
+    background-color: #e8e1d5;
+    padding: 25px;
+    margin: 20px;
+    border: solid;
+    border-color: #ded6ca;
+    border-radius: 10px;
+}
+
+
+/* TEAM TABLE */
+
+table {
+    width: 100%;
+}
+
+td {
+    background-color: snow;
+    padding: 20px;
+    border: solid;
+    border-color: #ded6ca;
+    border-radius: 8px;
+    transition:
+            box-shadow 250ms ease,
+            transform 250ms ease;
+}
+td:hover {
+    box-shadow:
+            0 4px 12px rgb(0 0 0 / 6%),
+            0 16px 40px rgb(0 0 0 / 12%);
+    transform: translateY(-3px);
+}
+
+article {
+    padding: 10px;
+}
+
+article img {
+    width: 150px;
+    border-radius: 8px;
+}
+
+
+/* LINKS */
+
+a {
+    color: #315b55;
+}
+
+a:hover {
+    color: #b36b48;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #243d3a;
+    padding: 20px;
+}
+
+footer p {
+    color: #ffffff;
+}
+/* MAIN PAGE HEADINGS */
+
+h1,
+h2,
+h3 {
+    color: #243d3a;
+}
+
+/* ITALIC TEXT INSIDE HEADINGS */
+
+h1 em,
+h2 em,
+h3 em {
+    color: #243d3a;
+}
