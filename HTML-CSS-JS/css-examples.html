@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>HTML-CSS-JS Examples | Group 04</title>
+    <link rel="stylesheet" href="assets/style.css" type="text/css">
+</head>
+<body>
+
+<header>
+    <h1>GROUP 04</h1>
+    <p>Student Portfolio Website</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="classes.html">Classes</a>
+        <a href="projects.html">Projects</a>
+        <a href="books.html">Books</a>
+        <a href="css-examples.html">CSS Examples</a>
+        <a href="contact.html">Contact</a>
+        <a href="html-site.html">HTML Site</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <p>05 / WEB TECHNOLOGIES</p>
+        <h1>HTML-CSS-JS</h1>
+        <p>Examples of common HTML-CSS-JS elements and their usage.</p>
+    </section>
+
+
+
+    <section id="forms" class="html5-controls">
+        <h2>HTML5 Form Controls</h2>
+
+        <p>
+            Examples of different HTML5 input types.
+        </p>
+
+        <form>
+
+        <div class="control-example">
+            <h3>Radio Buttons</h3>
+            <p>Choose your study level:</p>
+
+            <label>
+                <input type="radio" name="level" value="beginner">
+                Beginner
+            </label>
+
+            <label>
+                <input type="radio" name="level" value="intermediate">
+                Intermediate
+            </label>
+
+            <label>
+                <input type="radio" name="level" value="advanced">
+                Advanced
+            </label>
+        </div>
+
+        <div class="control-example">
+            <h3>Checkboxes</h3>
+            <p>Choose your interests:</p>
+
+            <label>
+                <input type="checkbox" name="interest" value="design">
+                Web Design
+            </label>
+
+            <label>
+                <input type="checkbox" name="interest" value="programming">
+                Programming
+            </label>
+
+            <label>
+                <input type="checkbox" name="interest" value="technology">
+                Technology
+            </label>
+        </div>
+
+        <div class="control-example">
+            <h3>Date</h3>
+            <label for="study-date">Choose a date:</label><br>
+            <input type="date" id="study-date" name="study-date">
+        </div>
+
+        <div class="control-example">
+            <h3>Number</h3>
+            <label for="hours">How many hours do you study per day?</label><br>
+            <input type="number" id="hours" name="hours" min="1" max="24">
+        </div>
+
+        <div class="control-example">
+            <h3>Password</h3>
+            <label for="demo-password">Enter a password:</label><br>
+            <input type="password" id="demo-password" name="password">
+        </div>
+
+        <div class="control-example">
+            <h3>Color</h3>
+            <label for="favorite-color">Choose your favorite color:</label><br>
+            <input type="color" id="favorite-color" name="color">
+        </div>
+
+        <div class="control-example">
+            <h3>Range</h3>
+            <label for="satisfaction">Rate your learning experience:</label><br>
+            <input type="range" id="satisfaction"
+                   name="satisfaction" min="1" max="10">
+        </div>
+
+        <div class="control-example">
+            <h3>Search</h3>
+            <label for="search-example">Search for a topic:</label><br>
+            <input type="search" id="search-example"
+                   name="search" placeholder="Search...">
+        </div>
+
+        <div class="control-example">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+        </form>
+
+    </section>
+
+
+    <section>
+        <h2>JavaScript Examples</h2>
+
+        <h3>1. Change HTML Content</h3>
+
+        <p id="demo">JavaScript can change HTML content.</p>
+
+        <button type="button"
+                onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>
+            Click Me to Change!
+        </button>
+
+        <hr>
+
+        <h3>2. Show Hidden HTML Element</h3>
+
+        <p>JavaScript can show hidden HTML elements.</p>
+
+        <p id="hidden-demo" style="display:none">
+            Hello JavaScript!
+        </p>
+
+        <button type="button"
+                onclick="document.getElementById('hidden-demo').style.display='block'">
+            Click Me!
+        </button>
+    </section>
+
+
+</main>
+
+<footer>
+    <hr>
+    <p>Copyright &copy; Group 04</p>
+    <p>Student Personal Website</p>
+</footer>
+
+</body>
+</html>

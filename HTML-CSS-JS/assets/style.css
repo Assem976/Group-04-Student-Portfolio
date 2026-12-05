@@ -145,3 +145,30 @@ h2 em,
 h3 em {
     color: #243d3a;
 }
+
+/* PAGE SECTIONS */
+nav.page-sections {
+    background-color: #e8e1d5;
+    border: solid;
+    border-color: #ded6ca;
+    border-radius: 10px;
+}
+
+nav.page-sections h2,
+nav.page-sections a {
+    color: #243d3a;
+}
+
+nav.page-sections a:hover {
+    color: #b36b48;
+}
+
+.control-example input[type="submit"],
+.control-example input[type="reset"] {
+    background-color: #315b55;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}

@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,56 +6,113 @@
     <title>HTML-Only Version | Group 04</title>
 </head>
 <body>
+
 <header>
     <h1>GROUP 04</h1>
     <p>Student Portfolio Website</p>
+
     <nav>
         <a href="index.html">Home</a>
         <a href="resume.html">Resume</a>
         <a href="classes.html">Classes</a>
         <a href="projects.html">Projects</a>
         <a href="books.html">Books</a>
-        <a href="html5.html">HTML 5 Examples</a>
+        <a href="html5-examples.html">HTML 5 Examples</a>
         <a href="contact.html">Contact</a>
         <a href="css-site.html">CSS Site</a>
     </nav>
 </header>
+
 <main>
+
     <section>
         <p>06 / GET IN TOUCH</p>
         <h1>Say <em>hello.</em></h1>
-        <p>Sample contact cards for our assignment. All details below are fictional demo information, not
-            real contact details.</p>
+        <p>
+            Contact our team members or send us a message.<br>
+            (The details below are fictional demo information.)
+        </p>
     </section>
-    <div>
-        <article>
-            <h2>Assem Hand</h2>
-            assem.hand@example.com<br>
-            +1 202-555-0101<br>
-            Istanbul, Turkey
-        </article>
-            <hr>
-        <article>
-            <h2>Maryam Huseynova</h2>
-            maryam.h@example.com<br>
-            +1 202-555-0102<br>
-            Istanbul, Turkey<br>
-        </article>
-            <hr>
-        <article>
-            <h2>Fakhriya Asgarova</h2>
-            f.asgarova@example.com<br>
-            +1 202-555-0103<br>
-            Istanbul, Turkey<br>
-        </article>
-            <hr>
-        <article>
-            <h2>Riad Shabanov</h2>
-            riad.shabanov@example.com<br>
-            +1 202-555-0104<br>
-            Istanbul, Turkey<br>
-        </article>
-    </div>
+
+    <table border="1" width="100%">
+        <tr>
+            <td width="60%" valign="top">
+
+                <h2>Our Team</h2>
+
+                <article>
+                    <h2>Assem Hand</h2>
+                    assem.hand@example.com<br>
+                    +1 202-555-0101<br>
+                    Istanbul, Turkey
+                </article>
+
+                <hr>
+
+                <article>
+                    <h2>Maryam Huseynova</h2>
+                    maryam.h@example.com<br>
+                    +1 202-555-0102<br>
+                    Istanbul, Turkey
+                </article>
+
+                <hr>
+
+                <article>
+                    <h2>Fakhriya Asgarova</h2>
+                    f.asgarova@example.com<br>
+                    +1 202-555-0103<br>
+                    Istanbul, Turkey
+                </article>
+
+                <hr>
+
+                <article>
+                    <h2>Riad Shabanov</h2>
+                    riad.shabanov@example.com<br>
+                    +1 202-555-0104<br>
+                    Istanbul, Turkey
+                </article>
+
+            </td>
+
+            <td width="40%" valign="top">
+
+                <h2>Contact Details</h2>
+
+                <p><strong>Group:</strong> Group 04</p>
+                <p><strong>University:</strong> Istanbul Medipol University</p>
+                <p><strong>Location:</strong> Istanbul, Turkey</p>
+                <p><strong>Email:</strong> group04@example.com</p>
+
+                <hr>
+
+                <h2>Send Us a Message</h2>
+
+                <form>
+                    <p>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name">
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email">
+                    </p>
+
+                    <p>
+                        <label for="message">Your Message:</label><br>
+                        <textarea id="message" name="message"
+                                  rows="5" cols="25"></textarea>
+                    </p>
+
+                    <input type="submit" value="Send">
+                    <input type="reset" value="Cancel">
+                </form>
+
+            </td>
+        </tr>
+    </table>
 
 </main>
 

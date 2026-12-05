@@ -2,60 +2,119 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>HTML-Only Version | Group 04</title>
+    <title>Contact | Group 04</title>
     <link rel="stylesheet" href="assets/style.css" type="text/css">
 </head>
 <body>
+
 <header>
     <h1>GROUP 04</h1>
     <p>Student Portfolio Website</p>
+
     <nav>
         <a href="index.html">Home</a>
         <a href="resume.html">Resume</a>
         <a href="classes.html">Classes</a>
         <a href="projects.html">Projects</a>
         <a href="books.html">Books</a>
-        <a href="html5.html">HTML 5 Examples</a>
+        <a href="css-examples.html">CSS Examples</a>
         <a href="contact.html">Contact</a>
-        <a href="css-site.html">CSS Site</a>
+        <a href="html-site.html">HTML Site</a>
     </nav>
 </header>
+
 <main>
+
     <section>
         <p>06 / GET IN TOUCH</p>
         <h1>Say <em>hello.</em></h1>
-        <p>Sample contact cards for our assignment. All details below are fictional demo information, not
-            real contact details.</p>
+        <p>
+            Contact our team members or send us a message.<br>
+            (The details below are fictional demo information.)
+        </p>
     </section>
-    <div>
-        <article>
-            <h2>Assem Hand</h2>
-            assem.hand@example.com<br>
-            +1 202-555-0101<br>
-            Istanbul, Turkey
-        </article>
-            <hr>
-        <article>
-            <h2>Maryam Huseynova</h2>
-            maryam.h@example.com<br>
-            +1 202-555-0102<br>
-            Istanbul, Turkey<br>
-        </article>
-            <hr>
-        <article>
-            <h2>Fakhriya Asgarova</h2>
-            f.asgarova@example.com<br>
-            +1 202-555-0103<br>
-            Istanbul, Turkey<br>
-        </article>
-            <hr>
-        <article>
-            <h2>Riad Shabanov</h2>
-            riad.shabanov@example.com<br>
-            +1 202-555-0104<br>
-            Istanbul, Turkey<br>
-        </article>
-    </div>
+
+    <table class="contact-layout">
+        <tr>
+            <td class="contact-members">
+
+                <h2>Our Team</h2>
+
+                <article>
+                    <h3>Assem Hand</h3>
+                    <p>assem.hand@example.com</p>
+                    <p>+1 202-555-0101</p>
+                    <p>Istanbul, Turkey</p>
+                </article>
+
+                <hr>
+
+                <article>
+                    <h3>Maryam Huseynova</h3>
+                    <p>maryam.h@example.com</p>
+                    <p>+1 202-555-0102</p>
+                    <p>Istanbul, Turkey</p>
+                </article>
+
+                <hr>
+
+                <article>
+                    <h3>Fakhriya Asgarova</h3>
+                    <p>f.asgarova@example.com</p>
+                    <p>+1 202-555-0103</p>
+                    <p>Istanbul, Turkey</p>
+                </article>
+
+                <hr>
+
+                <article>
+                    <h3>Riad Shabanov</h3>
+                    <p>riad.shabanov@example.com</p>
+                    <p>+1 202-555-0104</p>
+                    <p>Istanbul, Turkey</p>
+                </article>
+
+            </td>
+
+            <td class="contact-sidebar">
+
+                <section>
+                    <h2>Contact Details</h2>
+
+                    <p><strong>Group:</strong> Group 04</p>
+                    <p><strong>University:</strong> Istanbul Medipol University</p>
+                    <p><strong>Location:</strong> Istanbul, Turkey</p>
+                    <p><strong>Email:</strong> group04@example.com</p>
+                </section>
+
+                <section>
+                    <h2>Send Us a Message</h2>
+
+                    <form>
+                        <p>
+                            <label for="name">Name:</label><br>
+                            <input type="text" id="name" name="name">
+                        </p>
+
+                        <p>
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email">
+                        </p>
+
+                        <p>
+                            <label for="message">Your Message:</label><br>
+                            <textarea id="message" name="message"
+                                      rows="5" cols="25"></textarea>
+                        </p>
+
+                        <input type="submit" value="Send">
+                        <input type="reset" value="Cancel">
+                    </form>
+                </section>
+
+            </td>
+        </tr>
+    </table>
 
 </main>
 
